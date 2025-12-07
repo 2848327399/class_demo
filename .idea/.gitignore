@@ -1,0 +1,32 @@
+# 默认忽略的文件
+/shelf/
+/workspace.xml
+# 基于编辑器的 HTTP 客户端请求
+/httpRequests/
+# Datasource local storage ignored files
+/dataSources/
+/dataSources.local.xml
+# 编译生成文件
+*.class
+
+# 构建输出目录
+target/
+build/
+
+# 临时文件和 IDE 配置
+.idea/
+.project
+.classpath
+*.iml
+
+# 日志文件
+*.log
+
+# 依赖包
+lib/
+*.jar
+
+# 密钥和证书文件
+*.key
+*.pem
+*.crt
